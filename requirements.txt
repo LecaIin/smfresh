@@ -1,0 +1,9 @@
+# Core numerical / plotting dependencies
+matplotlib>=3.7
+
+# Real cryptographic backend
+py_ecc>=6.0.0
+ckzg>=1.0.0
+
+# Optional but useful for local testing and artifact checks
+pytest>=7.0
